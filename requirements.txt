@@ -1,0 +1,13 @@
+# 边缘端和服务器端通用依赖
+paho-mqtt==1.6.1
+opencv-python==4.8.1.78
+numpy==1.24.3
+Pillow==10.0.1
+
+# 边缘端特定依赖
+torch==2.0.1
+torchvision==0.15.2
+
+# 服务器端特定依赖
+Flask==2.3.3
+flask-cors==4.0.0

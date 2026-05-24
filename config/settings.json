@@ -1,0 +1,29 @@
+{
+  "mqtt": {
+    "broker": "localhost",
+    "port": 1883,
+    "topic": "defect_detection/alerts",
+    "username": "",
+    "password": "",
+    "keepalive": 60
+  },
+  "edge": {
+    "camera_index": 0,
+    "capture_interval": 2.0,
+    "confidence_threshold": 0.5,
+    "model_path": "../models/yolov5s.pt",
+    "defect_classes": ["scratch", "dent", "crack"],
+    "image_save_path": "../captured_images",
+    "device": "cpu"
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "database_path": "defect_detection.db",
+    "image_store_path": "../stored_images"
+  },
+  "client": {
+    "popup_display_time": 5000,
+    "max_history_items": 100
+  }
+}
